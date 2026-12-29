@@ -134,8 +134,4 @@ The agentic architecture used in this project is designed to be extensible and s
 
 <hr>
 
-🎗️🙏 **THANK YOU !!** :) <br>
-<b>-_with love & regards : Subinoy Bera (developer)_</b><br>
-🧡🤍💚
-
 
